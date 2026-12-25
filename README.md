@@ -34,3 +34,11 @@ Olist Brazilian E-Commerce Public Dataset
 
 ## Project Objective
 To transform raw e-commerce data into actionable business insights using data cleaning, analysis and interactive visualizations.
+
+## Power BI Dashboard
+
+### Dashboard Page 1
+![Dashboard Page 1](screenshots/powerbi_dashboard_page1.png)
+
+### Dashboard Page 2
+![Dashboard Page 2](screenshots/powerbi_dashboard_page2.png)
